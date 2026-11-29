@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.png" alt="BulbaOS bulb" width="100%"></p>
+<p align="center"><img src="assets/banner.png" alt="bulb" width="100%"></p>
 
 # bulb
 
